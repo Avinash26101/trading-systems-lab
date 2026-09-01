@@ -1,0 +1,14 @@
+build/
+build-*/
+*.o
+*.a
+synthetic_ticks.csv
+equity.csv
+market_data.bin
+artifacts/
+artifacts_*/
+v3_artifacts/
+v3_artifacts*/
+.DS_Store
+.vscode/
+.idea/
