@@ -1,5 +1,3 @@
-# Portfolio / Interview Notes
-
 ## Matching engine design
 
 ### Hot path
