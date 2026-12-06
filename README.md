@@ -1,7 +1,3 @@
-# HFT Flagship Projects v4
-
-Two end-to-end C++20 portfolio projects aimed at HFT / low-latency SWE interviews.
-
 ## 1. Matching Engine
 
 A deterministic price-time-priority exchange core supporting:
