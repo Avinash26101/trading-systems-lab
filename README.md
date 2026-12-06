@@ -60,9 +60,3 @@ cmake -S . -B build-sanitize -DCMAKE_BUILD_TYPE=Debug \
 cmake --build build-sanitize -j
 ASAN_OPTIONS=detect_leaks=1 ctest --test-dir build-sanitize --output-on-failure
 ```
-
-## Important scope
-
-This is a **fully functional deterministic simulator / portfolio project within the documented model**, not an exchange-grade production trading stack. It intentionally does not claim real venue connectivity, kernel bypass, hardware timestamping, PTP synchronization, FPGA acceleration, or real network latency.
-
-Never copy benchmark numbers from this repository into a resume without reproducing them on your own hardware and configuration.
